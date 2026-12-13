@@ -17,8 +17,7 @@ spec:
   owner: group:default/team-a.o
   system: system-a
   x-operation-id:
-    - OperationTableComputation
-    - OperationTableAnotherComputation
-    - TableComputation
+    - AreYouThere
+    - AmericanPie
   definition:
     $text: https://raw.githubusercontent.com/c4rth/playground-openapi/refs/heads/main/ecommerce/ecommerce-openapi-v1.0.0.yaml
